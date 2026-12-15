@@ -1,0 +1,8 @@
+101|Algoritma dan Pemrograman C++|Rinaldi Munir|Informatika|R-A1|2021|7|7|0
+102|Struktur Data Modern|Budi Raharjo|Informatika|R-A2|2022|4|4|0
+103|Matematika Diskrit|Kenneth H. Rosen|Matematika|R-B1|2019|3|3|0
+104|Clean Code|Robert C. Martin|Software Eng|R-A3|2018|3|3|0
+105|Laskar Pelangi|Andrea Hirata|Novel|R-C1|2005|6|6|0
+106|Bumi Manusia|Pramoedya Ananta Toer|Sastra|R-C2|2005|4|4|0
+107|Sistem Basis Data|Fathansyah|Informatika|R-A1|2020|5|5|0
+108|Jaringan Komputer Dasar|Andrew S. Tanenbaum|Jaringan|R-B2|2021|3|3|0
